@@ -130,7 +130,7 @@ export const demo = {
 
 export const credits = {
   label: "Site desenvolvido por Vitor Otávio",
-  url: "https://vitorportfolio-sites.vercel.app",
+  url: "https://portfolio.vitorotavio.workers.dev",
 };
 
 /* ───────────── Navegação e textos de interface ───────────── */

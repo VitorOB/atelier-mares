@@ -197,7 +197,7 @@ Projetos de exemplo (fictícios, nomes provisórios):
 
 **Contato:** formulário curto (nome, tipo de projeto, cidade, mensagem) → o botão "Enviar pelo WhatsApp" abre o WhatsApp com a mensagem montada. Ao lado: cidade, e-mail e Instagram (de exemplo). O botão fixo de WhatsApp (círculo verde-veneziana, canto inferior direito, respeitando a área segura do iPhone) aparece em todas as páginas, menos na de Contato, onde o formulário já cumpre o papel.
 
-**Rodapé (todas as páginas):** contato, navegação, aviso "Projetos e equipe fictícios, para demonstração" (desligável no `siteConfig.ts`) e "Site desenvolvido por Vitor Otávio", com link para https://vitorportfolio-sites.vercel.app.
+**Rodapé (todas as páginas):** contato, navegação, aviso "Projetos e equipe fictícios, para demonstração" (desligável no `siteConfig.ts`) e "Site desenvolvido por Vitor Otávio", com link para https://portfolio.vitorotavio.workers.dev.
 
 ---
 

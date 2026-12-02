@@ -34,7 +34,7 @@ Escritório pequeno e autoral do litoral sul, que projeta casa e interior juntos
 - Todo o conteúdo editável em src/content/siteConfig.ts. Nenhum texto fixo nos componentes.
 - Fotos gratuitas do Unsplash por URL, com texto alternativo em português.
 - Sem 3D nem maquetes navegáveis. Um único efeito de assinatura.
-- Rodapé: "Site desenvolvido por Vitor Otávio" com link para https://vitorportfolio-sites.vercel.app
+- Rodapé: "Site desenvolvido por Vitor Otávio" com link para https://portfolio.vitorotavio.workers.dev
 
 ## Brand Commitments
 

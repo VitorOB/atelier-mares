@@ -68,4 +68,4 @@ O `vercel.json` já cuida de endereços sem `.html` e do cache dos arquivos.
 
 ---
 
-Site desenvolvido por [Vitor Otávio](https://vitorportfolio-sites.vercel.app).
+Site desenvolvido por [Vitor Otávio](https://portfolio.vitorotavio.workers.dev).
