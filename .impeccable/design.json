@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T22:00:00Z",
+  "title": "Design System: Atelier Marés",
+  "extensions": {
+    "colorMeta": {
+      "verde": {
+        "role": "primary",
+        "displayName": "Verde-veneziana",
+        "canonical": "#1f3a31",
+        "tonalRamp": [
+          "#0e1c17",
+          "#162c25",
+          "#1f3a31",
+          "#2a4a40",
+          "#3f6457",
+          "#6a8b7f",
+          "#a3bab1",
+          "#dbe5e0"
+        ]
+      },
+      "verde-2": {
+        "role": "primary",
+        "displayName": "Verde-veneziana aceso",
+        "canonical": "#2a4a40",
+        "tonalRamp": [
+          "#11211c",
+          "#1b3029",
+          "#243f36",
+          "#2a4a40",
+          "#456b5e",
+          "#6f9184",
+          "#a7bfb5",
+          "#dde7e2"
+        ]
+      },
+      "ocre": {
+        "role": "secondary",
+        "displayName": "Ocre-fresta",
+        "canonical": "#a86f24",
+        "tonalRamp": [
+          "#3a2408",
+          "#5a3810",
+          "#7d4f18",
+          "#a86f24",
+          "#c48a3c",
+          "#d9a85a",
+          "#ebcf9d",
+          "#f8eedb"
+        ]
+      },
+      "ocre-claro": {
+        "role": "secondary",
+        "displayName": "Ocre-claro",
+        "canonical": "#d9a85a",
+        "tonalRamp": [
+          "#3d2a0c",
+          "#634516",
+          "#8c6324",
+          "#b58539",
+          "#d9a85a",
+          "#e6c083",
+          "#f0d8b1",
+          "#faf0df"
+        ]
+      },
+      "cal": {
+        "role": "neutral",
+        "displayName": "Cal",
+        "canonical": "#edefec",
+        "tonalRamp": [
+          "#232522",
+          "#3c3f3b",
+          "#5e615b",
+          "#868a84",
+          "#b0b4ae",
+          "#dcdfda",
+          "#edefec",
+          "#f8f9f7"
+        ]
+      },
+      "sombra": {
+        "role": "neutral",
+        "displayName": "Sombra de cal",
+        "canonical": "#dcdfda",
+        "tonalRamp": [
+          "#222421",
+          "#3a3d39",
+          "#5a5d58",
+          "#82867f",
+          "#adb1aa",
+          "#c9ccc6",
+          "#dcdfda",
+          "#eff1ee"
+        ]
+      },
+      "granito": {
+        "role": "neutral",
+        "displayName": "Granito",
+        "canonical": "#5e615b",
+        "tonalRamp": [
+          "#1a1b19",
+          "#2d2f2b",
+          "#444741",
+          "#5e615b",
+          "#7c7f78",
+          "#9fa29b",
+          "#c6c8c2",
+          "#ebece9"
+        ]
+      },
+      "musgo": {
+        "role": "neutral",
+        "displayName": "Musgo",
+        "canonical": "#c9d3c9",
+        "tonalRamp": [
+          "#1f2620",
+          "#364037",
+          "#536053",
+          "#748274",
+          "#98a698",
+          "#c9d3c9",
+          "#dde4dd",
+          "#f1f4f1"
+        ]
+      },
+      "erro": {
+        "role": "neutral",
+        "displayName": "Telha",
+        "canonical": "#9b3b2b",
+        "tonalRamp": [
+          "#2e0f0a",
+          "#4d1a12",
+          "#72281c",
+          "#9b3b2b",
+          "#bd5c4a",
+          "#d68c7e",
+          "#ebbfb6",
+          "#f8e8e4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display-1": {
+        "displayName": "Display 1",
+        "purpose": "Título de cada página e nome do próximo projeto."
+      },
+      "display-2": {
+        "displayName": "Display 2",
+        "purpose": "Títulos de seção, bloco de contato, itens do menu do celular."
+      },
+      "display-3": {
+        "displayName": "Display 3",
+        "purpose": "Nome de projeto sob a foto, títulos de item, nomes da equipe."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Frase de apoio sob títulos, 46 a 60ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corrido, até 64ch."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Local, cidade e ano sob fotos; avisos de exemplo. Cor granito."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Interface: menu, filtros, botões, ficha técnica, rótulos de formulário. Caixa normal."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "Só o nome Atelier Marés."
+      }
+    },
+    "shadows": [
+      {
+        "name": "filete-lamina",
+        "value": "inset 0 -1px 0 rgb(217 168 90 / 0.6)",
+        "purpose": "Filete de luz na borda inferior de cada lâmina da veneziana."
+      },
+      {
+        "name": "contorno-vazado",
+        "value": "inset 0 0 0 1px rgb(237 239 236 / 0.55)",
+        "purpose": "Borda do botão vazado claro sobre verde; 100% em hover."
+      },
+      {
+        "name": "anel-flutuante",
+        "value": "0 0 0 1px rgb(237 239 236 / 0.6)",
+        "purpose": "Filete de cal de 1px em volta do botão fixo de WhatsApp; contorno, não elevação."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Entradas de seção (400ms, 12px), troca de página (220ms), pressão do botão (140ms), abertura de fallback das lâminas (700ms)."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.77, 0, 0.175, 1)",
+        "purpose": "Token definido para movimentos de ida e volta; sem uso recorrente no build atual."
+      },
+      {
+        "name": "veneziana-scrub",
+        "value": "GSAP ScrollTrigger, scaleY de (1 - abertura) a 0, scrub 0.6, stagger 0.07, power1.inOut",
+        "purpose": "Abertura das lâminas com a rolagem; 72% abertas na primeira tela, 30% nos destaques; ficam abertas depois de completas."
+      },
+      {
+        "name": "transicao-estado",
+        "value": "160ms ease",
+        "purpose": "Cor de fundo, texto e sublinhado em hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ],
+    "layout": {
+      "shell": "Coluna flexível min-height 100dvh; main flex-1, rodapé encostado na base em páginas curtas.",
+      "heroCap": "Veneziana de abertura da página inicial limitada a max-height calc(100svh - 22rem) a partir de lg."
+    }
+  },
+  "components": [
+    {
+      "name": "Botão escuro",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "Envio do formulário de contato; fundo verde, canto reto.",
+      "html": "<button class=\"ds-btn ds-btn-dark\">Enviar pelo WhatsApp</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.625rem; min-height: 3rem; padding: 0.875rem 1.5rem; border: 0; border-radius: 0; font-family: var(--font-display, 'Archivo Variable', sans-serif); font-stretch: 108%; font-weight: 480; font-size: 0.9375rem; letter-spacing: 0.01em; cursor: pointer; transition: transform 140ms cubic-bezier(0.23,1,0.32,1), background-color 160ms ease, color 160ms ease; } .ds-btn:active { transform: scale(0.97); } .ds-btn:focus-visible { outline: 2px solid var(--color-ocre, #a86f24); outline-offset: 3px; } .ds-btn-dark { background: var(--color-verde, #1f3a31); color: var(--color-cal, #edefec); } .ds-btn-dark:hover { background: var(--color-verde-2, #2a4a40); }"
+    },
+    {
+      "name": "Botões sobre verde",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Par do bloco de contato: claro (WhatsApp) e vazado (formulário).",
+      "html": "<div class=\"ds-verde\"><button class=\"ds-btn2 ds-btn-light\">Conversar no WhatsApp</button> <button class=\"ds-btn2 ds-btn-outline\">Usar o formulário</button></div>",
+      "css": ".ds-verde { background: #1f3a31; padding: 2rem; display: flex; gap: 0.75rem; flex-wrap: wrap; } .ds-btn2 { min-height: 3rem; padding: 0.875rem 1.5rem; border: 0; border-radius: 0; font-family: 'Archivo Variable', sans-serif; font-stretch: 108%; font-weight: 480; font-size: 0.9375rem; letter-spacing: 0.01em; cursor: pointer; transition: transform 140ms cubic-bezier(0.23,1,0.32,1), background-color 160ms ease, box-shadow 160ms ease; } .ds-btn2:active { transform: scale(0.97); } .ds-btn2:focus-visible { outline: 2px solid #d9a85a; outline-offset: 3px; } .ds-btn-light { background: #edefec; color: #1f3a31; } .ds-btn-light:hover { background: #ffffff; } .ds-btn-outline { background: transparent; color: #edefec; box-shadow: inset 0 0 0 1px rgb(237 239 236 / 0.55); } .ds-btn-outline:hover { box-shadow: inset 0 0 0 1px #edefec; }"
+    },
+    {
+      "name": "Campo",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Campo do formulário: fundo sombra, só filete na base, foco ocre.",
+      "html": "<label class=\"ds-label\" for=\"ds-nome\">Nome</label><input id=\"ds-nome\" class=\"ds-field\" placeholder=\"Seu nome\">",
+      "css": ".ds-label { display: block; font-family: 'Archivo Variable', sans-serif; font-stretch: 106%; font-weight: 460; font-size: 0.875rem; letter-spacing: 0.01em; color: #1f3a31; margin-bottom: 0.5rem; } .ds-field { width: 100%; min-height: 3.25rem; padding: 0.75rem 0.875rem; background: var(--color-sombra, #dcdfda); color: #1f3a31; border: 0; border-bottom: 1px solid #1f3a31; border-radius: 0; font-family: 'Source Serif 4 Variable', Georgia, serif; font-size: 16px; line-height: 1.4; transition: background-color 160ms ease; } .ds-field::placeholder { color: #5e615b; opacity: 1; } .ds-field:focus-visible { outline: 2px solid #a86f24; outline-offset: 0; background: #e5e8e3; } .ds-field[aria-invalid=\"true\"] { border-bottom: 2px solid #9b3b2b; }"
+    },
+    {
+      "name": "Navegação",
+      "kind": "nav",
+      "refersTo": "label",
+      "description": "Cabeçalho: wordmark largo, itens em label granito, ativo verde com traço ocre.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-wordmark\" href=\"#\">Atelier Marés</a><nav><a href=\"#\" class=\"ds-nav-item is-active\">Projetos</a><a href=\"#\" class=\"ds-nav-item\">Escritório</a><a href=\"#\" class=\"ds-nav-item\">Processo</a><a href=\"#\" class=\"ds-nav-item\">Contato</a></nav></header>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; height: 72px; padding: 0 1.5rem; background: #edefec; } .ds-nav nav { display: flex; gap: 2rem; } .ds-wordmark { font-family: 'Archivo Variable', sans-serif; font-stretch: 122%; font-weight: 480; font-size: 1.0625rem; color: #1f3a31; text-decoration: none; } .ds-nav-item { position: relative; padding: 0.5rem 0; font-family: 'Archivo Variable', sans-serif; font-stretch: 106%; font-weight: 460; font-size: 0.875rem; letter-spacing: 0.01em; color: #5e615b; text-decoration: none; transition: color 150ms ease; } .ds-nav-item:hover, .ds-nav-item.is-active { color: #1f3a31; } .ds-nav-item.is-active::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: #a86f24; } .ds-nav-item:focus-visible { outline: 2px solid #a86f24; outline-offset: 3px; }"
+    },
+    {
+      "name": "Link",
+      "kind": "custom",
+      "refersTo": "label",
+      "description": "Link sublinhado fino que acende em ocre no hover; link quieto mostra o sublinhado só no hover.",
+      "html": "<p class=\"ds-links\"><a href=\"#\" class=\"ds-link\">Ver projetos</a> &nbsp; <a href=\"#\" class=\"ds-link-quiet\">Casa Campeche</a></p>",
+      "css": ".ds-links { background: #edefec; color: #1f3a31; padding: 1rem; font-family: 'Archivo Variable', sans-serif; font-stretch: 106%; font-weight: 460; } .ds-link, .ds-link-quiet { color: inherit; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 0.3em; } .ds-link { text-decoration-color: currentColor; transition: text-decoration-color 160ms ease, text-decoration-thickness 160ms ease; } .ds-link:hover { text-decoration-color: #a86f24; text-decoration-thickness: 2px; } .ds-link-quiet { text-decoration-color: transparent; transition: text-decoration-color 160ms ease; } .ds-link-quiet:hover { text-decoration-color: currentColor; } .ds-link:focus-visible, .ds-link-quiet:focus-visible { outline: 2px solid #a86f24; outline-offset: 3px; }"
+    },
+    {
+      "name": "Veneziana",
+      "kind": "custom",
+      "refersTo": "verde",
+      "description": "Assinatura: lâminas de verde chapado com filete de luz ocre por cima da foto; abrem só por scaleY.",
+      "html": "<div class=\"ds-vn\"><div class=\"ds-vn-photo\"></div><div class=\"ds-vn-slats\"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>",
+      "css": ".ds-vn { position: relative; overflow: hidden; aspect-ratio: 12 / 5; background: #dcdfda; } .ds-vn-photo { position: absolute; inset: 0; background: linear-gradient(#9fb9cc 0 45%, #b98a52 45% 70%, #6f8b5a 70%); } .ds-vn-slats { position: absolute; inset: 0; display: grid; grid-template-rows: repeat(12, minmax(0, 1fr)); row-gap: 1px; } .ds-vn-slats i { display: block; transform-origin: 50% 0; transform: scaleY(0.28); background: #1f3a31; box-shadow: inset 0 -1px 0 rgb(217 168 90 / 0.6); transition: transform 700ms cubic-bezier(0.23,1,0.32,1); } .ds-vn:hover .ds-vn-slats i { transform: scaleY(0); }"
+    },
+    {
+      "name": "Ficha técnica",
+      "kind": "custom",
+      "refersTo": "label",
+      "description": "Termos em label granito e valores em serifa, entre filetes de verde a 20%.",
+      "html": "<dl class=\"ds-ficha\"><div><dt>Local</dt><dd>Campeche, Florianópolis</dd></div><div><dt>Ano</dt><dd>2024</dd></div><div><dt>Área</dt><dd>320 m²</dd></div></dl>",
+      "css": ".ds-ficha { margin: 0; border-top: 1px solid rgb(31 58 49 / 0.2); background: #edefec; color: #1f3a31; } .ds-ficha div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding: 0.75rem 0; border-bottom: 1px solid rgb(31 58 49 / 0.2); } .ds-ficha dt { font-family: 'Archivo Variable', sans-serif; font-stretch: 106%; font-weight: 460; font-size: 0.875rem; letter-spacing: 0.01em; color: #5e615b; padding-top: 0.125rem; } .ds-ficha dd { margin: 0; font-family: 'Source Serif 4 Variable', Georgia, serif; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Botão fixo de WhatsApp",
+      "kind": "button",
+      "refersTo": "whatsapp-floating",
+      "description": "Quadrado verde de 52px no canto inferior direito, sem raio e sem sombra, com anel de cal de 1px; some sobre o bloco de contato e o rodapé.",
+      "html": "<a href=\"#\" class=\"ds-wa\" aria-label=\"WhatsApp\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z\"/></svg></a>",
+      "css": ".ds-wa { display: inline-flex; align-items: center; justify-content: center; width: 3.25rem; height: 3.25rem; border-radius: 0; background: #1f3a31; color: #edefec; box-shadow: 0 0 0 1px rgb(237 239 236 / 0.6); transition: background-color 160ms ease, transform 140ms cubic-bezier(0.23,1,0.32,1); } .ds-wa:hover { background: #2a4a40; } .ds-wa:active { transform: scale(0.97); } .ds-wa:focus-visible { outline: 2px solid #a86f24; outline-offset: 3px; }"
+    },
+    {
+      "name": "Próximo projeto",
+      "kind": "custom",
+      "refersTo": "display-1",
+      "description": "Fim da página de projeto: filete, nome em Display 1 sem rótulo acima, local e 'Próximo projeto' em linha abaixo, capa 4:5 à direita.",
+      "html": "<a href=\"#\" class=\"ds-next\"><span><span class=\"ds-next-name\">Casa Campeche</span><span class=\"ds-next-meta\"><span>Campeche, Florianópolis</span><span class=\"ds-next-label\">Próximo projeto</span></span></span><span class=\"ds-next-photo\"></span></a>",
+      "css": ".ds-next { display: grid; grid-template-columns: 1fr 9rem; gap: 1.5rem; align-items: end; padding-top: 1.5rem; border-top: 1px solid rgb(31 58 49 / 0.2); background: #edefec; color: #1f3a31; text-decoration: none; } .ds-next-name { display: block; font-family: 'Archivo Variable', sans-serif; font-stretch: 118%; font-weight: 330; font-size: clamp(2.25rem, 1.15rem + 4.6vw, 4.875rem); line-height: 1.02; letter-spacing: -0.025em; text-decoration: underline 1px transparent; text-underline-offset: 0.3em; transition: text-decoration-color 160ms ease; } .ds-next:hover .ds-next-name { text-decoration-color: currentColor; } .ds-next-meta { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; margin-top: 0.75rem; font-family: 'Source Serif 4 Variable', Georgia, serif; font-size: 0.875rem; color: #5e615b; } .ds-next-label { font-family: 'Archivo Variable', sans-serif; font-stretch: 106%; font-weight: 460; letter-spacing: 0.01em; color: #1f3a31; } .ds-next-photo { aspect-ratio: 4 / 5; background: #dcdfda; } .ds-next:focus-visible { outline: 2px solid #a86f24; outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Luz em frestas",
+    "overview": "O site é uma fachada caiada do litoral catarinense. Paredes de texto em cal alternam com vãos de foto, e as fotos chegam atrás de venezianas verdes cujas lâminas se abrem com a rolagem. A tinta e a superfície são o mesmo verde da veneziana; o ocre aparece só como a luz que passa pela fresta: foco, estado ativo, seleção.\n\nA densidade é baixa e arquitetônica. Os títulos são largos e leves (Archivo esticado, peso abaixo de 400), o texto corrido é serifado (Source Serif 4). Não há cartões, não há raio, não há sombra de elevação, não há degradê: tudo é tinta chapada. A estrutura vem de filetes finos de verde a 20%, de uma grade de 12 colunas usada de forma desencontrada (vãos de fachada, nunca três colunas iguais) e de grandes intervalos verticais de cal.\n\nA página termina sempre numa superfície verde só: o bloco de contato e o rodapé compartilham o mesmo `verde`, sem divisão de cor entre eles.",
+    "keyCharacteristics": [
+      "Duas superfícies apenas: cal (parede) e verde (veneziana, contato, rodapé, menu do celular).",
+      "Ocre raro e funcional: foco, item ativo, sublinhado em hover, seleção de texto.",
+      "Títulos em Archivo largo e leve; texto em Source Serif 4 com eixo óptico.",
+      "Fotos sempre em vão retangular, sem raio, sobre `sombra` enquanto carregam.",
+      "Assinatura: a veneziana de lâminas que se abre com a rolagem e fica aberta."
+    ],
+    "rules": [
+      {
+        "name": "The Fresta Rule",
+        "body": "O ocre é luz, não decoração: aparece só em foco, estado ativo, hover de link e seleção. Nunca é fundo de botão, nunca preenche área.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Walls Rule",
+        "body": "Uma superfície é cal ou é verde. Não há terceira cor de fundo; `sombra` só existe dentro de campos e por trás de fotos.",
+        "section": "colors"
+      },
+      {
+        "name": "The Same-Ink Rule",
+        "body": "Sobre verde, o secundário é `musgo` e a luz é `ocre-claro`; sobre cal, o secundário é `granito` e a luz é `ocre`. Não troque os pares.",
+        "section": "colors"
+      },
+      {
+        "name": "The Wide-and-Light Rule",
+        "body": "Títulos ficam largos e leves (peso entre 330 e 400). Peso alto em display quebra a fachada.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Caps Rule",
+        "body": "Nenhum texto em caixa alta nem com espaçamento largo de rótulo; o label usa +0.01em e caixa normal.",
+        "section": "typography"
+      },
+      {
+        "name": "The Bays Rule",
+        "body": "Uma lista de obras nunca é uma grade de colunas iguais; cada item tem largura, coluna inicial e recuo próprios.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Wall Rule",
+        "body": "Nada tem sombra nem degradê: paredes, fotos, lâminas e o botão fixo são tinta chapada. `box-shadow` só desenha filetes de 1px.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** usar só cal e verde como superfícies, e reservar ocre para foco, ativo, hover de link e seleção.",
+      "**Do** apresentar obras em vãos de larguras e alturas diferentes na grade de 12 colunas, com recuos verticais.",
+      "**Do** abrir seções com um filete de verde a 20% e 1.5rem de respiro, não com caixas.",
+      "**Do** usar a veneziana nas fotos de primeira tela (72% aberta) e nos destaques (30% aberta), animando só `transform`.",
+      "**Do** terminar cada página com o bloco de contato verde colado ao rodapé verde.",
+      "**Do** usar `musgo` e `ocre-claro` sobre verde, e `granito` e `ocre` sobre cal."
+    ],
+    "donts": [
+      "**Don't** arredondar cantos de nada: fotos, botões (inclusive o fixo de WhatsApp), campos ou blocos.",
+      "**Don't** pôr sombra de elevação nem degradê em nenhuma peça, lâminas incluídas; `box-shadow` só serve para filetes de 1px.",
+      "**Don't** colocar título por cima de foto em tela cheia nem montar grades de três cartões iguais.",
+      "**Don't** usar texto em caixa alta, rótulos espaçados ou pequenos rótulos decorativos acima de títulos.",
+      "**Don't** usar ocre como fundo de botão ou de área.",
+      "**Don't** usar peso alto em títulos Archivo; ficam entre 330 e 400."
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-ssr
+.env
+*.local
+
+# Cache local do hook da impeccable
+.impeccable/hook.cache.json
