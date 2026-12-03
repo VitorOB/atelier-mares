@@ -107,7 +107,7 @@ export const business = {
   state: "SC",
   region: "Atendemos em Florianópolis e no litoral de Santa Catarina.",
   /** Só números, com DDI e DDD. Ex.: "5548999999999". Vazio = o WhatsApp abre para a pessoa escolher o contato. */
-  whatsapp: "",
+  whatsapp: "5531993628211",
   /** Ex.: "contato@seuescritorio.com.br". Vazio = não aparece. */
   email: "",
   /** Endereço completo do perfil. Ex.: "https://instagram.com/seuescritorio". Vazio = não aparece. */
